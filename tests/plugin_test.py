@@ -9,8 +9,8 @@ async def test_plugin_metadata(app: App):
     """测试插件元数据加载是否正常"""
     from nonebot_plugin_ban_tools import __plugin_meta__
 
-    assert __plugin_meta__.name == "名称"
-    assert __plugin_meta__.description == "描述"
+    assert __plugin_meta__.name == "Ban Tools"
+    assert "禁言" in __plugin_meta__.description
     assert __plugin_meta__.type == "application"
 
 
